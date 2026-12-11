@@ -1,0 +1,43 @@
+{
+ "schema": 1,
+ "updated": "2026-12-11T21:54:08Z",
+ "sources": [
+  {
+   "id": "supabase",
+   "releases": "https://zziylhduejyvtqkrdeis.supabase.co/storage/v1/object/public/updates/morrow/{folder}/releases.json",
+   "files": "https://zziylhduejyvtqkrdeis.supabase.co/storage/v1/object/public/updates/morrow/{folder}/{tag}/{file}"
+  },
+  {
+   "id": "github",
+   "api": "https://api.github.com/repos/NotZeox1/{repo}/releases/latest",
+   "files": "https://github.com/NotZeox1/{repo}/releases/download/{tag}/{file}"
+  },
+  {
+   "id": "codeberg",
+   "files": "https://codeberg.org/zeox4111/Morrow-Downloads/releases/download/{cbtag}/{file}"
+  }
+ ],
+ "repos": {
+  "pc": "Morrow-PC",
+  "android": "Morrow-Android",
+  "tv": "Morrow-Android"
+ },
+ "codebergTagPrefix": {
+  "pc": "v",
+  "android": "android-v",
+  "tv": "android-v"
+ },
+ "minimumVersion": {
+  "pc": null,
+  "android": null,
+  "tv": null
+ },
+ "paused": false,
+ "message": null,
+ "configUrls": [
+  "https://morrowmovies.vercel.app/api/update.json",
+  "https://zziylhduejyvtqkrdeis.supabase.co/storage/v1/object/public/updates/morrow/update.json",
+  "https://codeberg.org/zeox4111/Morrow-Downloads/raw/branch/main/update.json",
+  "https://raw.githubusercontent.com/NotZeox1/Morrow-PC/main/update.json"
+ ]
+}
