@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-13T18:45:09Z",
+ "updated": "2026-12-13T22:54:08Z",
  "sources": [
   {
    "id": "supabase",
@@ -19,16 +19,19 @@
  ],
  "repos": {
   "pc": "Morrow-PC",
+  "mac": "Morrow-PC",
   "android": "Morrow-Android",
   "tv": "Morrow-Android"
  },
  "codebergTagPrefix": {
   "pc": "v",
+  "mac": "v",
   "android": "android-v",
   "tv": "android-v"
  },
  "minimumVersion": {
   "pc": null,
+  "mac": null,
   "android": null,
   "tv": null
  },
