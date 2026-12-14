@@ -1,7 +1,12 @@
 {
  "schema": 1,
- "updated": "2026-12-13T22:54:08Z",
+ "updated": "2026-12-14T00:07:18Z",
  "sources": [
+  {
+   "id": "vercel",
+   "releases": "https://morrowmovies.vercel.app/dl/{folder}/releases.json",
+   "files": "https://morrowmovies.vercel.app/dl/{folder}/{tag}/{file}"
+  },
   {
    "id": "supabase",
    "releases": "https://zziylhduejyvtqkrdeis.supabase.co/storage/v1/object/public/updates/morrow/{folder}/releases.json",
